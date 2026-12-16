@@ -1,6 +1,41 @@
 {
   "news": [
     {
+      "division": "AVP본부",
+      "d": "2026-12-16",
+      "t": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGM2E1b2dqX0RsbkFuaFNmemtFSV9JbFJLLTh5dmUtQVJyZ0c2NkowbjFFd0dDbEROV2lsTG1EMGJheTVRRkV1bmFWZ1g?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-16",
+      "t": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
+      "s": "지디넷코리아",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-16",
+      "t": "美 보스턴 다이내믹스, '베호'와 제휴해 4족 보행 로봇 배송 시장 진출",
+      "s": "로봇신문",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44WlowU29LYm04eUxPSGxYbHNtZ3oxZ0huejNrM0ZGUEdDYkdQZjVxYmdVU2FWVENIWF9TWkZ2VnRpV3BxVV9SU2RzZFZGWnRtdGl6SDVFMWJ0N3BrSUw5ejVDMjZDUWpyUWtqRg?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-16",
+      "t": "보스턴다이내믹스 스팟, 내년 하반기 미국 택배배달 업무 투입",
+      "s": "연합뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52YTRpUzNRbTVIV2ZxR1ZkYW8zcWxESkM1b1R5eHFUOGE5UC1uVDFFUGtwa2REakJQdGpxYXNqbUtkSzFtTHFYYjNmTVdPYUxMYndBN19pNmxQVVXSAWBBVV95cUxOZm5Dc0hZdmE3dHFLbXBQa2lRczRsbWRDYmp6ZmtzenJvU3VpTm1ISjRxWDVmWHA0S0hZTUNjaUw4MU9UV2Zma0NadDlLRkFxai1ZRnF3aUYzQml0WDI3eFo?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-15",
+      "t": "[단독] 현대차, 자율주행차량 주행평가 재도전에선 성공…적합 판정 받아",
+      "s": "KBS 뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcF9PamFGSElJTVg5ckhpZG1EQXlGdU5pZVNXaEMyVTAwQ2tVT1pSNExvQnZzclppT3BLOUUtOUtKdkZ6dnRiS2VIR3BlZGdfbkVJX3ZPZ01Mbkk?oc=5"
+    },
+    {
       "division": "SDV본부",
       "d": "2026-12-15",
       "t": "국표원, SDV 전환 위한 API 국가표준 7종 제정 추진",
@@ -15,13 +50,6 @@
       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoMXRFVGJpNWVhRVNSMThNOWlqQUhoRWswUjhiaEExdDltM2Z5YjdacGY4N3A4N09kM1VUTGJLTkVkZy04WTJyM3RteWtLMWFKbkNZRGg2aE4xYmJaMVIybmU2eTJZRlZSY3Buclpn?oc=5"
     },
     {
-      "division": "AVP본부",
-      "d": "2026-12-15",
-      "t": "오토노머스에이투지, 레벨4 자율주행 기술 고도화…독자 모델 ‘A2Z AI’ 개발",
-      "s": "디지털데일리",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTmFIS0trR09ua3c5Y2NQczltSlZpQlVyTHpaekNreU52SmE1SWpKSzdPVHVSQW9iUFhqSjAta3JGQ3BjTERDMEprclVMS0pRUWx3d1lSb3FfaTlpc2NiWmR1VTM?oc=5"
-    },
-    {
       "division": "승용사업부",
       "d": "2026-12-15",
       "t": "현대차, 튀르키예 공장서 신형 바이욘 양산 돌입…유연 생산체제로 中 저가 공세 돌파",
@@ -29,46 +57,11 @@
       "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWN3YzX3h6aGhVb3hwejNFa0RpdUdPSzBrZ0FGVk9ad0dnWVE0YTVOaEx2cjN2cmxvTXhJdmNaS19MM2gwVURic3RXVWw2aEJoRktPU3lJYi12aS1JZHVhU0JGUQ?oc=5"
     },
     {
-      "division": "AVP본부",
-      "d": "2026-12-14",
-      "t": "[단독]현대차, 광주에 '로보택시' 거점…자체 AI '레벨4' 검증 시동",
-      "s": "아이뉴스24",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KNU1hYkVDMkhvTXJibE9yZnRYVVo5SVhsM2x6TUllb0lHYnl4aGZTWV9EaGlIZUFiMWROMmU4RVp3aXVoTzVQRXR5Zw?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-14",
-      "t": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByZDd0eU5FcEJXeWNFdzBFWDFXVldYWTRRLTMxbV83cjJNaWJzVkx6X2Nudy1HWUEwM1MyX1BZbWpXOTljWjhQdTktVzFYQ0pHSzJ0eGlqdDBwVFBtcUhLRnNidW9FUnlHSGRZa0hYdGhSTUdoVG9F?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-14",
-      "t": "‘바퀴 달린 스마트폰’ 시대 본격화… 정부, SDV 표준화로 미래차 경쟁력 강화",
-      "s": "테크데일리",
-      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mY2c5Q2Rmc09jZXRjVzB1V0xZQ1lTQ3MtX241aTdpdDdpNi0wb0lNRHAycVlXOHpHaDFlSDRfa2ZVamRLYU5JQlVzVWljRENaVWdLSzFFT2c3bS1RTGlVV2xzOFVRTWw4a2owZVVfeF9CUdIBckFVX3lxTE1mY2c5Q2Rmc09jZXRjVzB1V0xZQ1lTQ3MtX241aTdpdDdpNi0wb0lNRHAycVlXOHpHaDFlSDRfa2ZVamRLYU5JQlVzVWljRENaVWdLSzFFT2c3bS1RTGlVV2xzOFVRTWw4a2owZVVfeF9CUQ?oc=5"
-    },
-    {
       "division": "SDV본부",
       "d": "2026-12-14",
       "t": "소프트웨어 중심 자동차 ‘SDV’ 전환 가속화",
       "s": "정보통신신문",
       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uMWxZNVhpMnpKNjJibmV5Q09qZTNIS0FyMHNTUnk0eU43Zzd4NEFBTk0xMWlkbVREVkhITjFjYVlwYWxBek1Bd2VfUU1SaDNlQ2hXc2RpZ192NVZhbHZYeXVNUHl5bkha0gFsQVVfeXFMT1BDeFVxLThyWkdnaldTQ0pMc3hBaktkVk91R2UyYW9vZ3FEZnVaSi1KZlRqa1drUTk3N0M0c196VWlkRnBudmh4djdvaThiS1o3UksyMTBEYXRPb05zakdvU21BNEtwVl92cnV6?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-13",
-      "t": "현대차·기아 ‘셔클’, 상암 무인 자율주행택시 호출·관제 맡는다",
-      "s": "전기신문",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yYmhrakFJLUpoQ20tWFRZTVhvU3Rqd1BXZmVBdjg0bXhucGpYYzBoMkE4cFU1N2RGemwtT2RDM3VVZGdzRktZeGJmSHh2ODZnQkd3bVdKWTJudkthSG9Wb2d3OXRUS3ZvbHJfcNIBcEFVX3lxTE9hTFJ6UWJlQVUwOW5NcGw4Qk42dHN5OGV1NXc3STZRTUE4YjRWM2pUSXR3czdXUkZIMG5xclFDMVdEQ2EtNnJLVXFERmEybWRsTGhMYmYxeWJ3UjN6M1poTW1tVWxObk41akphT2dDaGw?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-11",
-      "t": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… CES 2027서 '핸드 그리퍼' 공개",
-      "s": "로봇신문",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10T1Z5dVJEMXA2MUc1akJpd0ZJTVpmNlJBQnV6dG5SUDFoTGZiS1p1Y21MbEZ4NkNFandmSWVqYnU0NDEtR3dPZjVUS1N4Ml9nRXBROVdXNWlZekY4MVN6SzhnMTdKWS04Q181cA?oc=5"
     },
     {
       "division": "승용사업부",
@@ -128,6 +121,48 @@
     },
     {
       "division": "AAM본부",
+      "d": "2022-07-29",
+      "t": "현대차그룹, ‘미래 항공 모빌리티’의 개념을 다시 정립하다 | 저널 | 현대자동차그룹",
+      "s": "Hyundai Motor Group",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYQlhLNWJmR3JCSEJmanZpZEk5MTE2US1BM09FM0ZEWEdPR000aUVGU2tBckgtTkc0Q0dFeUdkbEJZR0t3UmNMc1cwdW5jbkRGQm42YXBOZkF0OFdPemppNko4WnVYRzdKVXlic2diZVg?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-15",
+      "t": "오토노머스에이투지, 레벨4 자율주행 기술 고도화…독자 모델 ‘A2Z AI’ 개발",
+      "s": "디지털데일리",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTmFIS0trR09ua3c5Y2NQczltSlZpQlVyTHpaekNreU52SmE1SWpKSzdPVHVSQW9iUFhqSjAta3JGQ3BjTERDMEprclVMS0pRUWx3d1lSb3FfaTlpc2NiWmR1VTM?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-14",
+      "t": "[단독]현대차, 광주에 '로보택시' 거점…자체 AI '레벨4' 검증 시동",
+      "s": "아이뉴스24",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KNU1hYkVDMkhvTXJibE9yZnRYVVo5SVhsM2x6TUllb0lHYnl4aGZTWV9EaGlIZUFiMWROMmU4RVp3aXVoTzVQRXR5Zw?oc=5"
+    },
+    {
+      "division": "SDV본부",
+      "d": "2026-12-14",
+      "t": "‘바퀴 달린 스마트폰’ 시대 본격화… 정부, SDV 표준화로 미래차 경쟁력 강화",
+      "s": "테크데일리",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mY2c5Q2Rmc09jZXRjVzB1V0xZQ1lTQ3MtX241aTdpdDdpNi0wb0lNRHAycVlXOHpHaDFlSDRfa2ZVamRLYU5JQlVzVWljRENaVWdLSzFFT2c3bS1RTGlVV2xzOFVRTWw4a2owZVVfeF9CUdIBckFVX3lxTE1mY2c5Q2Rmc09jZXRjVzB1V0xZQ1lTQ3MtX241aTdpdDdpNi0wb0lNRHAycVlXOHpHaDFlSDRfa2ZVamRLYU5JQlVzVWljRENaVWdLSzFFT2c3bS1RTGlVV2xzOFVRTWw4a2owZVVfeF9CUQ?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-13",
+      "t": "현대차·기아 ‘셔클’, 상암 무인 자율주행택시 호출·관제 맡는다",
+      "s": "전기신문",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yYmhrakFJLUpoQ20tWFRZTVhvU3Rqd1BXZmVBdjg0bXhucGpYYzBoMkE4cFU1N2RGemwtT2RDM3VVZGdzRktZeGJmSHh2ODZnQkd3bVdKWTJudkthSG9Wb2d3OXRUS3ZvbHJfcNIBcEFVX3lxTE9hTFJ6UWJlQVUwOW5NcGw4Qk42dHN5OGV1NXc3STZRTUE4YjRWM2pUSXR3czdXUkZIMG5xclFDMVdEQ2EtNnJLVXFERmEybWRsTGhMYmYxeWJ3UjN6M1poTW1tVWxObk41akphT2dDaGw?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-11",
+      "t": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… CES 2027서 '핸드 그리퍼' 공개",
+      "s": "로봇신문",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10T1Z5dVJEMXA2MUc1akJpd0ZJTVpmNlJBQnV6dG5SUDFoTGZiS1p1Y21MbEZ4NkNFandmSWVqYnU0NDEtR3dPZjVUS1N4Ml9nRXBROVdXNWlZekY4MVN6SzhnMTdKWS04Q181cA?oc=5"
+    },
+    {
+      "division": "AAM본부",
       "d": "2023-08-06",
       "t": "[Tech 스토리] 미래이동수단인 도심항공교통, 기술적으로는 이미 가능",
       "s": "뉴스핌",
@@ -167,13 +202,6 @@
       "t": "현대차, 북미 하이브리드 50%·유럽 전기차 42만 대 투트랙 승부수",
       "s": "초이스스탁US",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaWDlGZWNzOExPc0xkei1zLVlCNWtveWx6c0k5WjFhdko5SkJiR0FPcEdMWF9VTkZ0VThMX2NiV2JnM3FlLVpFaHE5dndKUC1iM21TdUd1SXdNSFBMcndjVEw2Yjk5RlE?oc=5"
-    },
-    {
-      "division": "AAM본부",
-      "d": "2022-07-29",
-      "t": "현대차그룹, ‘미래 항공 모빌리티’의 개념을 다시 정립하다 | 저널 | 현대자동차그룹",
-      "s": "Hyundai Motor Group",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYQlhLNWJmR3JCSEJmanZpZEk5MTE2US1BM09FM0ZEWEdPR000aUVGU2tBckgtTkc0Q0dFeUdkbEJZR0t3UmNMc1cwdW5jbkRGQm42YXBOZkF0OFdPemppNko4WnVYRzdKVXlic2diZVg?oc=5"
     },
     {
       "division": "로보틱스LAB",
@@ -251,39 +279,11 @@
       "t": "美 공군, 보스턴다이내믹스 로봇개 '배터리 자동교체' 117억 베팅",
       "s": "한국신용신문",
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzeHNvR1VHM1ZFNDBQbVBrajE5UFNQSDFkcDRzZmZxNGVwM1lRN1BuX0dSN2E5TFcwVzFUZTh3LUNZZ2NkdEU3RDVpRU9DYklYTUJkdmdyT0tZdXRHUGdOUGZHcS1RQVRzQzRj?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-09",
-      "t": "자율주행차 상용화 다가오는데…보험체계 연구 착수 지연",
-      "s": "뉴스토마토",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhZHg5dzM4R1FocVBmM2dlUzl0R2dQQ2pQYlhhNjkyRThpRG96Q1NLdVVjd0d2RG1FVlNtQWZXbmpsbUVUYlRTQlpSS2l3bXQ1aVJLSENzUkt6WEtQcElLaQ?oc=5"
-    },
-    {
-      "division": "수소연료전지",
-      "d": "2026-12-10",
-      "t": "수소 1회 충전으로 1,468.950 km, 넥쏘 기네스 세계기록 달성 | 영상미디어 | 현대자동차그룹",
-      "s": "Hyundai Motor Group",
-      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXRkRTc0cDVpc2R1NVR3bk0tZnRGOXBab1YxeGU5dkstcjJZYlAyMHlCVDYyanBhUklZajFtbkdhOGVhWHh2WnNRc2pnaGZPWEhaMVlWWk44cnVteUF0UWljMndWVEI4aUVHU29Ed096YTdqMlA1dWJJNU11RjBfeFRoY2Jqa0tRaDRoay1QUG0tYW95ODk5akstUFhpZw?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-09",
-      "t": "현대차 보스턴다이내믹스 '스팟', 美 국가핵안보국 원전 시설 사찰 훈련 투입",
-      "s": "더구루",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pd0NDSVVFZEI3Zng0cHR1VGZmRjVwbkZQa0NIZTVHSEFzelpGREZpdS1WUnhTMjdmaXdNYTJpOTg0QWtCSVRQSHVRSV9tamZibl91T1l1bi1hV05Oc0xndjQ3Yw?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-09",
-      "t": "보스턴다이내믹스 밸류체인 총정리 : 자동차 부품에서 로봇 부품으로.",
-      "s": "네이버 프리미엄콘텐츠",
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX05zNXRoQ0kwaTkxdUhlZnAtNXF6eVB1S2V3V3BvdWdMMGRiZEppTkc0LTF4aU9jREhNeHNnU09wYUM2dmVmTHM0RlJxV0UySHR1dXN2cUxVYUlLaWtVODZUdGdrSE5uOVpkUlBMQzNsSkJxbER3WXJmczh2Ym1rcUN5bw?oc=5"
     }
   ],
   "fx": {
-    "usdkrw": 1324.77,
-    "updatedAt": "2026-12-15T15:20:24.514Z"
+    "usdkrw": 1340.71,
+    "updatedAt": "2026-12-16T09:28:07.822Z"
   },
-  "updatedAt": "2026-12-15T15:20:24.514Z"
+  "updatedAt": "2026-12-16T09:28:07.822Z"
 }
