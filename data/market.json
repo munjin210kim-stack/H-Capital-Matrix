@@ -1,6 +1,34 @@
 {
   "news": [
     {
+      "division": "승용사업부",
+      "d": "2026-12-30",
+      "t": "美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까",
+      "s": "이데일리",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUJEbUhicWFxMEg2eFUwVGlObFJIQnRSRVhIWjktVFdCX1hrb1RLNjB5Mjh0b1NaMDdWZG9lNTRsZUozQmZFeFh4NVFvTU02OFlnODZid1dxUGZYbDZXb01kY25wcEFKTkhMOE5xUGdZQU9JWnY4NjE0eWNaSDEzaw?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-30",
+      "t": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
+      "s": "한국경제",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vS1M4MU01aTcxV0gwYkhnSERaVzFNb1dRZUxWY2dzOTMxVzdvalAyTE96MHB2b0ZQSHRtbmFYZlpkdTFCWUFFeXR0aXBFaEZMdHI4amJSaWVjQQ?oc=5"
+    },
+    {
+      "division": "SDV본부",
+      "d": "2026-12-30",
+      "t": "토요타, 차세대 RAV4 공개…독자 OS '아린' 첫 탑재로 SDV 전환 본격화",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPM2p3WHNkRkJSdVFhMDQyc0lPTUl4empXZkM4dW1EYTNRY0xaZmlqZ1hDeU9NVm9pQ3BFQWdGYThtNVFLYnhBU2lKN21tdEoxOHR5WTl4TUJYaVdVRXZFWkRRNVdCLXFsbTJjSHQ3b3c0X2JkbnR6cjZFRk9pY2lIbmJrOHVtT2xGcGJ0YS1aVkJuUjBlR3ZHTk56a28yU0xjWlIxQklGSmg0X2xlTVZhNC02WEtzWXQ1clNYTmJIR19CUGVJXzZSeWRpX2VMNy1lei0tYlFPejZST05hTmNvTmVkWUtRRDFzU0RSYnlpd0p2X3g5dld0VWlnUGVIa3FfaFk3cTJrb1MyLUlselowZFRYTWE1cExzWGpLaTVKOElqQkw2eVp2RXM1NGhHeVFEVkRfazBn?oc=5"
+    },
+    {
+      "division": "SDV본부",
+      "d": "2026-12-30",
+      "t": "HERE와 AWS, ‘SDV Accelerator’ 공개…소프트웨어 정의 차량 개발 속도 높인다",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RlRIV1hPY3hzbWV2VDhLUllrWWxrMGJscFZsb3RKdkZvQUFQODh3dXhTWWJzX0dxakpJdk5TczVFeThlREg0UnB0bE5aaU1sSU5iODRFUnlBTE4yMWpj?oc=5"
+    },
+    {
       "division": "AVP본부",
       "d": "2026-12-29",
       "t": "운전대 놓는 시대 성큼…자율주행 경쟁 새해 분수령",
@@ -8,39 +36,11 @@
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CM0FQdnN0SUVGdEVSMUpqc185Ums5Wnh1RE9SZTRqT0N0ZHA0Q1ltUkIyTmhYWkdIb1hGU3FzR3puWlBqa2k2aWlxSUxlTWFndWRVRHZ3?oc=5"
     },
     {
-      "division": "수소연료전지",
-      "d": "2026-12-29",
-      "t": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문",
-      "s": "지이코노미",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-29",
-      "t": "테슬라 '사이버캡' 일본 진출 청신호, 운전석 없는 車 안전기준 개정",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HZFB5Mnc2aXlNR1N3Rk1ONlp4U1k0UDRGX3RYVk5YVFQ2WHpnR3o3c2R5LUJQVlpZTjdMZlZBQ0I5RUtKRV9YbmRSM0k?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-29",
-      "t": "신차 개발 2년 '초스피드', 르노코리아 2029년 전동화 풀라인업 구축",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDkzY0daU003VjZQWGhiRkFMMDJTQnRDV3phWFVLYlRkbk4wM2tnV3pTQTdUMTJCRGEwTjk1WkhZcGhtQnRXTF9wQ3d4WTFmX3VkN0kxd3ZWWE81cjc2X3B4amxySkVRTGZQRjlLVU1IeWdiaEJTUlhucUZsNG9FclNrYjlLZw?oc=5"
-    },
-    {
       "division": "로보틱스LAB",
       "d": "2026-12-29",
       "t": "현우산업, 보스턴다이내믹스 공급망 진입",
       "s": "지디넷코리아",
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dUlGZWdER1JjTTJiWHhiOWN0YnphT0NmSnE3XzdnQWN2VmdHeFowTmdMNXhFUUVhdW9yZ3hfYnRxeUlmSkZTbDZwc3gxcHpqS2lRUjJB?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-28",
-      "t": "[김훈기 칼럼] 'SDV 다음은 AIDV' 완성차 업계, 수익 모델 찾아 총성 없는 전쟁",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQklpUUdJbE51d29KNVFKTVk1SERCSVhjTHF0NzRvNklPYVFQVlR3ZWZBU0lPeDlyb2JfNUluc01sU3dWM0V4Z0F6bG0zT08xNjY1cnJCanR0aVdFR0Q3dzBwWWFIa0JxaFdnMDE0LWpNd3VpdlVaSUp0dHpSRlBaT2NJVDdIWHhpYmpnRkxpUVFFaU8wRXk4NFJVXzNfbnI1UDI2QkFVTnJPYXpyRUV4R2F5UWtmd3V5UHk1RkIwaDFnQQ?oc=5"
     },
     {
       "division": "AVP본부",
@@ -52,9 +52,9 @@
     {
       "division": "로보틱스LAB",
       "d": "2026-12-28",
-      "t": "보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\"",
-      "s": "파이낸셜뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3bG1MN25tZEh5RURFT2NETnZEQXp1enJsR25HQU9QNm04TUVvSGJrSjh4a3V3TUdkQzZLLWhUZFZUV3lRNmlOUUlocXd0WnZHc2t2WHZtVW9ldw?oc=5"
+      "t": "클로봇, 보스턴다이내믹스 스팟 통합 파트너 2년 연속 인증",
+      "s": "마켓인",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaGdYbjczVmRnNmZOSG82TGlaem1EUHhXVlUtcDdNN25GZ2xLWW5GaHE1eGU0eE82V0F2b29CZDd6dnkyQVhsajVfbjJEWlRiLXd4bWNGMzkyWk1tVjdBVWkyQjNRZlFqUkFnZDlQWW82d1U?oc=5"
     },
     {
       "division": "수소연료전지",
@@ -64,11 +64,11 @@
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpeFgxNTRJRXpoYnBGdTB4ck4wTjNiVjBWV3RweWk1VG4wZGdORGwzc0Q1VTU3dUtOZVNFblBIUU84QU0ydEZNYWctRTY3cnFTTWlhcE1rRVg1X0J3Q0E?oc=5"
     },
     {
-      "division": "로보틱스LAB",
+      "division": "AVP본부",
       "d": "2026-12-28",
-      "t": "클로봇, 보스턴다이내믹스 시스템 통합 파트너 2년 연속 인증",
-      "s": "전자신문",
-      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NV3BMN1ozSmw4a3p5eU5BVjRuV0Q1YS15bUxsNHZhTzBpY3R4TnFkLXUzUy1yUHF3eE0yZFV5UTNoT0l0VGVyZnF5dklQZw?oc=5"
+      "t": "카카오모빌리티, 서울 자율주행 사업자 재선정…레벨4 무인운행 속도",
+      "s": "이데일리",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVIyMFFOaGRBby1McFBQcFBtQWUxbTVyMzZEeGRRS2x6bzQ4WEc4R0pCYUlDdHVkUlU1VDRwUmp1blVrMmxkdlVDSDFxeGV3UGtiUEVRSzRvUTlLSkM2UTdXand0UTluWWtmUEpXb29MMHhYNGNHeVpUSm45OHo1cg?oc=5"
     },
     {
       "division": "SDV본부",
@@ -106,11 +106,11 @@
       "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rRW9VZjQ5VmxvM1JLRllnUmVLaUZCanBtSEI0WU1lZEpqeFl6eFlYVG5PTklEc0phQTdvOUM3UVBFR1J3ZXNQdGxKMGZjZHNyaUl3ZFFyMTlUU3Awa2c?oc=5"
     },
     {
-      "division": "승용사업부",
-      "d": "2026-12-24",
-      "t": "토요타, 내년 하이브리드 생산 '역대 최대' … 현대차·기아와 경쟁 격화",
-      "s": "뉴데일리 경제",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJRk9zcHVSRW8wS0VSenh2UTBQLWNERlJKT0ZXS3BDOE9BcWUzSmdHUWh5X3dGNm1WMkM2VTdFN0RteUF4XzJtaEFPQUVkNklGNmk1YzJHQU1mbG54Sk1kLVdaM1NlN205ZERqSTY2aXIxYzlIN0hNT25sMNIBgAFBVV95cUxPR2xneXUzTmpWcUhvT3R4MUU4YUg5NFVRX3hGekw3RU52U2ZJSjRHTTE0dWp2YngwWDRYXzFIOHNrc0pXbl9qTEdydVNoM21SY1I5XzcxajJnTkFWdVJ1NWFFczVYUGIxb21uMGxLWGNGeXFhb1czTTdualVNYXNDMw?oc=5"
+      "division": "수소연료전지",
+      "d": "2026-12-16",
+      "t": "[르포] 현대차 수소기술 집약한 HTWO 광저우…핵심부품부터 현지 생산",
+      "s": "매일경제 마켓",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NYnZlZUlOVnh5Um02TlFpWTFyb05rbllpZG1EanVXMEh0M3ZiQTRVMGd4RTVZR19ha3hLaTlvcF9yZWZwektUeXZrb29vaV8yUlE?oc=5"
     },
     {
       "division": "경쟁사",
@@ -148,18 +148,53 @@
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vbkpSdHZ2eVFpSnZJbnpRQWFhNEtWZXJwUlRUdHRKYXl4VVN6SjJLaXFNQ0kySXQ1QWQ2MWxWaG9pZ0lNVDlMbVRUaVRQQmdLRHpiWnktdktRdDJ3RG5GV3Vn?oc=5"
     },
     {
+      "division": "수소연료전지",
+      "d": "2026-12-29",
+      "t": "[단독]국회예산결산특위 방문단장 자격으로 4박 6일 일정…현대차 HTWO·이항·DJI·BYD·텐센트 방문",
+      "s": "지이코노미",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kNXZucHRIbEhJNUVodmFCLXUtRVFlSGw0UkNMTmxZRmdxdHdZeDlna1dEWnVxQkJlbVR4aHk3enRyMkZ3R0FkUTl0c3BuUXQ3WEJZdkU0VllHYWFSSmtFLWs3NWJUcTA?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-29",
+      "t": "테슬라 '사이버캡' 일본 진출 청신호, 운전석 없는 車 안전기준 개정",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HZFB5Mnc2aXlNR1N3Rk1ONlp4U1k0UDRGX3RYVk5YVFQ2WHpnR3o3c2R5LUJQVlpZTjdMZlZBQ0I5RUtKRV9YbmRSM0k?oc=5"
+    },
+    {
+      "division": "SDV본부",
+      "d": "2026-12-29",
+      "t": "신차 개발 2년 '초스피드', 르노코리아 2029년 전동화 풀라인업 구축",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDkzY0daU003VjZQWGhiRkFMMDJTQnRDV3phWFVLYlRkbk4wM2tnV3pTQTdUMTJCRGEwTjk1WkhZcGhtQnRXTF9wQ3d4WTFmX3VkN0kxd3ZWWE81cjc2X3B4amxySkVRTGZQRjlLVU1IeWdiaEJTUlhucUZsNG9FclNrYjlLZw?oc=5"
+    },
+    {
+      "division": "SDV본부",
+      "d": "2026-12-28",
+      "t": "[김훈기 칼럼] 'SDV 다음은 AIDV' 완성차 업계, 수익 모델 찾아 총성 없는 전쟁",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQklpUUdJbE51d29KNVFKTVk1SERCSVhjTHF0NzRvNklPYVFQVlR3ZWZBU0lPeDlyb2JfNUluc01sU3dWM0V4Z0F6bG0zT08xNjY1cnJCanR0aVdFR0Q3dzBwWWFIa0JxaFdnMDE0LWpNd3VpdlVaSUp0dHpSRlBaT2NJVDdIWHhpYmpnRkxpUVFFaU8wRXk4NFJVXzNfbnI1UDI2QkFVTnJPYXpyRUV4R2F5UWtmd3V5UHk1RkIwaDFnQQ?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-28",
+      "t": "보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\"",
+      "s": "파이낸셜뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3bG1MN25tZEh5RURFT2NETnZEQXp1enJsR25HQU9QNm04TUVvSGJrSjh4a3V3TUdkQzZLLWhUZFZUV3lRNmlOUUlocXd0WnZHc2t2WHZtVW9ldw?oc=5"
+    },
+    {
+      "division": "승용사업부",
+      "d": "2026-12-24",
+      "t": "토요타, 내년 하이브리드 생산 '역대 최대' … 현대차·기아와 경쟁 격화",
+      "s": "뉴데일리 경제",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJRk9zcHVSRW8wS0VSenh2UTBQLWNERlJKT0ZXS3BDOE9BcWUzSmdHUWh5X3dGNm1WMkM2VTdFN0RteUF4XzJtaEFPQUVkNklGNmk1YzJHQU1mbG54Sk1kLVdaM1NlN205ZERqSTY2aXIxYzlIN0hNT25sMNIBgAFBVV95cUxPR2xneXUzTmpWcUhvT3R4MUU4YUg5NFVRX3hGekw3RU52U2ZJSjRHTTE0dWp2YngwWDRYXzFIOHNrc0pXbl9qTEdydVNoM21SY1I5XzcxajJnTkFWdVJ1NWFFczVYUGIxb21uMGxLWGNGeXFhb1czTTdualVNYXNDMw?oc=5"
+    },
+    {
       "division": "AVP본부",
       "d": "2026-12-28",
       "t": "아우디·카리아드, 독일 고속도로에서 레벨 4 자율주행 시험 승인",
       "s": "다나와 자동차",
       "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GU2U1WDVfd045MkVFNTYyVGxQQkVyVTc0QkNjV0NpbFhCZHRpX3B4SVVUckI0RVpTbThESHktZnJMNUJSUjRWWWltUEM?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-28",
-      "t": "카카오모빌리티, 서울 자율주행 사업자 재선정…레벨4 무인운행 속도",
-      "s": "이데일리",
-      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVIyMFFOaGRBby1McFBQcFBtQWUxbTVyMzZEeGRRS2x6bzQ4WEc4R0pCYUlDdHVkUlU1VDRwUmp1blVrMmxkdlVDSDFxeGV3UGtiUEVRSzRvUTlLSkM2UTdXand0UTluWWtmUEpXb29MMHhYNGNHeVpUSm45OHo1cg?oc=5"
     },
     {
       "division": "로보틱스LAB",
@@ -181,20 +216,6 @@
       "t": "[청년발언대] 전기차와 하이브리드…메타플랜트는 수요 변화에 어떻게 대응하나",
       "s": "청년일보",
       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ReG5lSk1xSUNfcVdhVlRYb21MSVB2aUpOdlkxTUw0T3F5U2NCSnV6SXFYMlAwVUZVdlFCQmlidi1TOEdQcE1SUmVqbDdvYVBLQnVabzJKamNGcEhSNkZaNmI3b1lSbm8?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-24",
-      "t": "HERE와 AWS, ‘SDV Accelerator’ 공개…소프트웨어 정의 차량 개발 속도 높인다",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtbWptWnBVTTVnZF9pRHgwdjhwZE41WFhqTGpFY3VRZkVxRDZlRnBCSzZhMGJoNXlrMXgxZTJYY3pFTHdqNWdnWGxuWW4?oc=5"
-    },
-    {
-      "division": "수소연료전지",
-      "d": "2026-12-16",
-      "t": "[르포] 현대차 수소기술 집약한 HTWO 광저우…핵심부품부터 현지 생산",
-      "s": "매일경제 마켓",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NYnZlZUlOVnh5Um02TlFpWTFyb05rbllpZG1EanVXMEh0M3ZiQTRVMGd4RTVZR19ha3hLaTlvcF9yZWZwektUeXZrb29vaV8yUlE?oc=5"
     },
     {
       "division": "경쟁사",
@@ -258,32 +279,11 @@
       "t": "[란생처음] 핸들 꽉 쥐는 나보다 핸들 없는 '로이'가 운전을 잘한다",
       "s": "아이뉴스24",
       "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JS095cDR2cWx1QmRMRm5vbjZWQWVvbjAwbU1yUE43Y2R6LWtOWUNDUlUxWHF4ZUIzTXhRcmc2dWxaeVp3V29jWU1Bdw?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-25",
-      "t": "자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진",
-      "s": "파이낸셜뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SV3MwX1k0NVJNbVdHRXFDU25hYnJ0ajR4OGNkSUtCTFIzS0tHMUJ5eXpNZkQyeFEwMlV0cGQ3ZHRodlk1TnZjXzFCb3h6bFV1T0lnRTY1LVkxUQ?oc=5"
-    },
-    {
-      "division": "수소연료전지",
-      "d": "2026-12-25",
-      "t": "현대차그룹, 中 수소 시장 선점 및 수소 사업 확장 교두보 HTWO 광저우 준공식 개최",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VR05oM0xxM1ZyY3BXT1FVZFQ0WjJ0TTRHMjFfUHZsZzRZWVhNdnI3Skc0LVh0emVmOXBoUVhKNU5GWGw3UFlhakg5M21xX0FXem1tdjFJMk9kRXBPWVE?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-22",
-      "t": "\"두 발로 걷는 로봇개\"…현대차 보스턴다이내믹스 '스팟', 깜짝 이족보행 시연",
-      "s": "더구루",
-      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00bWJFc0JCUWt4djd4RFNUSmZMcnBHeG1VbXpBUzdBbWE1bVVSNWJFUTVBQmZFaHIxTjlTNWpoMDlVaGs4N0ZlRkp3Wmt0Q3pwUG5jNnR4ZGNvMFhGS3gtbmlRQQ?oc=5"
     }
   ],
   "fx": {
-    "usdkrw": 1331.34,
-    "updatedAt": "2026-12-30T01:48:49.755Z"
+    "usdkrw": 1333.88,
+    "updatedAt": "2026-12-31T01:34:15.672Z"
   },
-  "updatedAt": "2026-12-30T01:48:49.755Z"
+  "updatedAt": "2026-12-31T01:34:15.672Z"
 }
