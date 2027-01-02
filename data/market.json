@@ -1,25 +1,46 @@
 {
   "news": [
     {
-      "division": "AVP본부",
-      "d": "2026-12-31",
-      "t": "유엔 WP29, 자율주행 레벨 4 최초 국제 기준 채택",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RdVBSY1JWRUhpZzd5Uy1QUGZ1a0dQVUY3bjd3QVVOSHVPV1BzamdRQWVkNXBjN05zWG5YTGY2Z0Z2anhlck0yTTR1a0JtekctZGpNcVZmVHlJdGFpczYzdVlB?oc=5"
+      "division": "로보틱스LAB",
+      "d": "2027-01-02",
+      "t": "보스턴 다이내믹스 창업자 “집이 숲보다 어렵다”… 로봇 상용화 현실 점검",
+      "s": "글로벌이코노믹",
+      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEE1OXp4S2pJVFFFaXRQTEJ6Qlo5cVFQbHgybnNoZDFGSkFYVkJ5YmxMcy1KSTFHUEZFWTR5Q1FMcFc5TWtacHRPOUM1SVNWMGQzTW9keUhfeDUzbkw4dEppM0RzRWZGV0l4LWVWaDB2eEJlcmF1QXZKenhQOW83Q1Vn?oc=5"
     },
     {
       "division": "SDV본부",
-      "d": "2026-12-31",
-      "t": "현대차·기아, 차세대 SDV 인재 육성 위한 ‘소프티어 부트캠프 6기’ 모집",
+      "d": "2027-01-01",
+      "t": "Qt그룹, AWS 마켓플레이스에 업계 최초로 ’소프트웨어 정의 차량(SDV)용 HMI 개발 플랫폼’ 등록",
       "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xT0pCS2xDTXltRzBmTGVLb0lnb3M3RGZ0MWpvTWY1bkZxWm5OUVkwSVlPZF80VTB4M0g3d0xGUzBXSW04YnBmZUlaWV8?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pRnNoclNJRVBrUjBmRUtQcWZHb3ZxRGZFUGpZVnE1WklkZWV3UUowRFRSd0JWSzJsZWhRalFzSWRRdllIbDd5UDZ6V1NvNGtYenN2d0x3ZDV3eF9YalE?oc=5"
     },
     {
       "division": "AVP본부",
-      "d": "2026-12-31",
-      "t": "중국, 첨단 자율주행차 최초 의무적 국가 안전 기준 도입… 레벨3와 레벨4 상용화 박차",
+      "d": "2027-01-01",
+      "t": "독일, 2021년 여름까지 레벨 4단계 자율주행 상용화 허가 준비",
       "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RZGZaWmRyVFZqaTI3VHlYLWJtU3JZNHhPNjl3VWpaQk5qd2otX2t2V1VvN0o4YjlFUW96Y2xiNHMtNFRJZ3Z6d2xNNEI3WTNoMU9mblpRUVJHT0lFTUE?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yYzBHaFhEX2lyb0l6b0poNWNCU1FEWlQ4Mk5oQ25uWXdqUnNmcTgxQkQ2Rk9oalpON0xYNlBwMzJlZmdmUWVzTU8zWW02Qjh3SUpCamtnX05uTjYzQ1E?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2027-01-01",
+      "t": "현대차, 레벨 4 자율주행차 플랫폼 공급 계획 발표",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSOE9rajI5VGdEeDZ2MWkzSEtFV2YybGFoanpoaTBQRVFoSEdhMWtURC1iVnR1MUoya3g3eHNTdTFJVDB4dHpnUWVBVGllU0RvbWJoem1rcU9wU1lFVFE?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2027-01-01",
+      "t": "정부, 2027년 완전자율주행 상용화 추진... 레벨4 '선허용·후관리' 전환",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByYXVFaXBYSzhuN3NmTGpMWE5kUF9DYlhERzMyTG1HWGRlcUdJeWFkbmdSWjM3bUQyejhJS0o5ZHQ0RHFZNTR6eXlvSVVrNGJhOFE5dXI5TW1tSVU0Qmc?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-31",
+      "t": "현대차그룹, 세계 최고 로봇 기업 ‘보스턴 다이내믹스’ 인수한다",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZWNJTlhjS01FUHdkWjZUX2NxY0VOMkdISGlyR0pINUo2WFRCUHhRYVR2QmNwRG1fRkF0bEtSM0FHSmFpWTEza1hzeDhZbDR1UDkwTnFaTGhJemhFbUE?oc=5"
     },
     {
       "division": "승용사업부",
@@ -27,13 +48,6 @@
       "t": "[2026 결산 현대차그룹] 정의선 회장의 ‘생산 유연성’·‘피지컬 AI ’가 이룬 한 해",
       "s": "한양경제",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE00UVBDd2hDWlVYR3FzTjM2QzdkZnhYV1ptSmtfVXpTQ2t5MjNpRVE5QmdybW10ZHRXak5KeWRrZ2dnLUtZdmoxbWgzUkhjQ3M3WGVCeGxqUUhnQ0hKVWhRcWJUbjdQUzc5emNnYUl1VGdoZw?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-31",
-      "t": "오토노머스에이투지, 기아 PBV 기반 레벨4 자율주행차 제작… APEC 투입",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OekwteDB6RGppODdqLWhOZVBJWGdqWkE2UkwwS3VhQ1RleWJhYk9zUUczQnoxZEd4d0ttUy1WTkJ4WW42blZfWWtfYnFfWUROdnFhekVDUzNYLXROd1Jn?oc=5"
     },
     {
       "division": "수소연료전지",
@@ -51,17 +65,10 @@
     },
     {
       "division": "로보틱스LAB",
-      "d": "2026-12-30",
-      "t": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
-      "s": "한국경제",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GWnZGQWdKMkJFM3RMRVRCVWZqZFphMHUtYmRUeEp3YVhTbWM5TmRDRXpiSloxUFY3SjRJcFJHdXFnazdlNHBhSWtudGFocmp1Y1NyUVBZbHo4Zw?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-30",
-      "t": "HERE와 AWS, ‘SDV Accelerator’ 공개…소프트웨어 정의 차량 개발 속도 높인다",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RlRIV1hPY3hzbWV2VDhLUllrWWxrMGJscFZsb3RKdkZvQUFQODh3dXhTWWJzX0dxakpJdk5TczVFeThlREg0UnB0bE5aaU1sSU5iODRFUnlBTE4yMWpj?oc=5"
+      "d": "2026-12-29",
+      "t": "클로봇, 보스턴다이내믹스 핵심 파트너로 입지 굳혀…‘시스템 통합 파트너' 2년 연속 인증",
+      "s": "로봇신문",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zcy1zSll0a1g1WDNudlpnVWx5cC1TNEY4VkN1UmJ6UHlmU0tld3ZranhNTngtUW5sbkxMamljOGNldUstUi1lWXFBdUlWUk1CeDE4U0QxRkt3d3JaQm13NHh2Wm5vS19SQXVWLQ?oc=5"
     },
     {
       "division": "승용사업부",
@@ -69,20 +76,6 @@
       "t": "기아 스포티지 하이브리드, 美 HMGMA 첫 생산…북미 전동화 전략 가속",
       "s": "다나와 자동차",
       "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWi13c2s3UWpfdGVhN1JhRTJmXzJoXzNpRjJnTUxNZUNaMERDdEY5UlJWMTlKZU12MFBkTzdWT05iRHFhMFYwUkxZcGczbGdwSE5zSU16Mm5TWEwxRzZXSU96MjExYkZsbFNBTWFNSDZGaUExVVBhNWtyWnBKWTdCNms3Zm9Qc0o1VHY3SDhNZWN6QXc0dkwzdklPcEstRlBGeWo2RHlvcUpTR0ZLTFVZN2hTZ3M5U3BqVUc4VQ?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-29",
-      "t": "클로봇, 보스턴다이내믹스 핵심 파트너 입지 강화…로봇 프로젝트 2년 만에 2배 이상 확대",
-      "s": "파이낸셜포스트",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Pa1RKOGpaY3ZDQzA0WE0wTC1HRC1QeUdILS1hSEIwQWtaWE1MY0dET29zR1dKT01tXzBCSzZoS251VW1xSGkybmZMZ3VkYUZhNmRmRnBaZnNYVzZiam5sR01zUGdZS1FwZF96SUJyR0RjbENT?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-29",
-      "t": "현우산업, 보스턴다이내믹스 공급망 진입",
-      "s": "지디넷코리아",
-      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dUlGZWdER1JjTTJiWHhiOWN0YnphT0NmSnE3XzdnQWN2VmdHeFowTmdMNXhFUUVhdW9yZ3hfYnRxeUlmSkZTbDZwc3gxcHpqS2lRUjJB?oc=5"
     },
     {
       "division": "SDV본부",
@@ -139,6 +132,55 @@
       "t": "“비행기까지 넘보나”... 현대자동차, 항공정비업 진출",
       "s": "www.mocar.kr",
       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vbkpSdHZ2eVFpSnZJbnpRQWFhNEtWZXJwUlRUdHRKYXl4VVN6SjJLaXFNQ0kySXQ1QWQ2MWxWaG9pZ0lNVDlMbVRUaVRQQmdLRHpiWnktdktRdDJ3RG5GV3Vn?oc=5"
+    },
+    {
+      "division": "경쟁사",
+      "d": "2026-03-30",
+      "t": "GM EV1부터 테슬라 로드스터까지…전기차 시대 첫 클래식카는?",
+      "s": "디지털투데이",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MWUJzTmZwdk9RNm16Q0dFcTg5MjdzQ2J2cHBvOF9XcjR3TUJCYU1HZjAyRnVGRW5uZDJXWFZVaGdaaHFkVmZldGVSUElkVUFRdU9YVjR4Q3ZWZURuekFEWUNkQ1Y1anVacTlJZFp5d0NqSEk?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-31",
+      "t": "유엔 WP29, 자율주행 레벨 4 최초 국제 기준 채택",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RdVBSY1JWRUhpZzd5Uy1QUGZ1a0dQVUY3bjd3QVVOSHVPV1BzamdRQWVkNXBjN05zWG5YTGY2Z0Z2anhlck0yTTR1a0JtekctZGpNcVZmVHlJdGFpczYzdVlB?oc=5"
+    },
+    {
+      "division": "SDV본부",
+      "d": "2026-12-31",
+      "t": "현대차·기아, 차세대 SDV 인재 육성 위한 ‘소프티어 부트캠프 6기’ 모집",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xT0pCS2xDTXltRzBmTGVLb0lnb3M3RGZ0MWpvTWY1bkZxWm5OUVkwSVlPZF80VTB4M0g3d0xGUzBXSW04YnBmZUlaWV8?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-31",
+      "t": "중국, 첨단 자율주행차 최초 의무적 국가 안전 기준 도입… 레벨3와 레벨4 상용화 박차",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RZGZaWmRyVFZqaTI3VHlYLWJtU3JZNHhPNjl3VWpaQk5qd2otX2t2V1VvN0o4YjlFUW96Y2xiNHMtNFRJZ3Z6d2xNNEI3WTNoMU9mblpRUVJHT0lFTUE?oc=5"
+    },
+    {
+      "division": "AVP본부",
+      "d": "2026-12-31",
+      "t": "오토노머스에이투지, 기아 PBV 기반 레벨4 자율주행차 제작… APEC 투입",
+      "s": "다나와 자동차",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OekwteDB6RGppODdqLWhOZVBJWGdqWkE2UkwwS3VhQ1RleWJhYk9zUUczQnoxZEd4d0ttUy1WTkJ4WW42blZfWWtfYnFfWUROdnFhekVDUzNYLXROd1Jn?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-30",
+      "t": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
+      "s": "한국경제",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GWnZGQWdKMkJFM3RMRVRCVWZqZFphMHUtYmRUeEp3YVhTbWM5TmRDRXpiSloxUFY3SjRJcFJHdXFnazdlNHBhSWtudGFocmp1Y1NyUVBZbHo4Zw?oc=5"
+    },
+    {
+      "division": "로보틱스LAB",
+      "d": "2026-12-29",
+      "t": "현우산업, 보스턴다이내믹스 공급망 진입",
+      "s": "지디넷코리아",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dUlGZWdER1JjTTJiWHhiOWN0YnphT0NmSnE3XzdnQWN2VmdHeFowTmdMNXhFUUVhdW9yZ3hfYnRxeUlmSkZTbDZwc3gxcHpqS2lRUjJB?oc=5"
     },
     {
       "division": "경쟁사",
@@ -237,53 +279,11 @@
       "t": "테슬라 '사이버캡' 일본 진출 청신호, 운전석 없는 車 안전기준 개정",
       "s": "다나와 자동차",
       "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HZFB5Mnc2aXlNR1N3Rk1ONlp4U1k0UDRGX3RYVk5YVFQ2WHpnR3o3c2R5LUJQVlpZTjdMZlZBQ0I5RUtKRV9YbmRSM0k?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-29",
-      "t": "신차 개발 2년 '초스피드', 르노코리아 2029년 전동화 풀라인업 구축",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDkzY0daU003VjZQWGhiRkFMMDJTQnRDV3phWFVLYlRkbk4wM2tnV3pTQTdUMTJCRGEwTjk1WkhZcGhtQnRXTF9wQ3d4WTFmX3VkN0kxd3ZWWE81cjc2X3B4amxySkVRTGZQRjlLVU1IeWdiaEJTUlhucUZsNG9FclNrYjlLZw?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-28",
-      "t": "[김훈기 칼럼] 'SDV 다음은 AIDV' 완성차 업계, 수익 모델 찾아 총성 없는 전쟁",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQklpUUdJbE51d29KNVFKTVk1SERCSVhjTHF0NzRvNklPYVFQVlR3ZWZBU0lPeDlyb2JfNUluc01sU3dWM0V4Z0F6bG0zT08xNjY1cnJCanR0aVdFR0Q3dzBwWWFIa0JxaFdnMDE0LWpNd3VpdlVaSUp0dHpSRlBaT2NJVDdIWHhpYmpnRkxpUVFFaU8wRXk4NFJVXzNfbnI1UDI2QkFVTnJPYXpyRUV4R2F5UWtmd3V5UHk1RkIwaDFnQQ?oc=5"
-    },
-    {
-      "division": "로보틱스LAB",
-      "d": "2026-12-28",
-      "t": "보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\"",
-      "s": "파이낸셜뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3bG1MN25tZEh5RURFT2NETnZEQXp1enJsR25HQU9QNm04TUVvSGJrSjh4a3V3TUdkQzZLLWhUZFZUV3lRNmlOUUlocXd0WnZHc2t2WHZtVW9ldw?oc=5"
-    },
-    {
-      "division": "승용사업부",
-      "d": "2026-12-24",
-      "t": "토요타, 내년 하이브리드 생산 '역대 최대' … 현대차·기아와 경쟁 격화",
-      "s": "뉴데일리 경제",
-      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJRk9zcHVSRW8wS0VSenh2UTBQLWNERlJKT0ZXS3BDOE9BcWUzSmdHUWh5X3dGNm1WMkM2VTdFN0RteUF4XzJtaEFPQUVkNklGNmk1YzJHQU1mbG54Sk1kLVdaM1NlN205ZERqSTY2aXIxYzlIN0hNT25sMNIBgAFBVV95cUxPR2xneXUzTmpWcUhvT3R4MUU4YUg5NFVRX3hGekw3RU52U2ZJSjRHTTE0dWp2YngwWDRYXzFIOHNrc0pXbl9qTEdydVNoM21SY1I5XzcxajJnTkFWdVJ1NWFFczVYUGIxb21uMGxLWGNGeXFhb1czTTdualVNYXNDMw?oc=5"
-    },
-    {
-      "division": "AVP본부",
-      "d": "2026-12-28",
-      "t": "아우디·카리아드, 독일 고속도로에서 레벨 4 자율주행 시험 승인",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GU2U1WDVfd045MkVFNTYyVGxQQkVyVTc0QkNjV0NpbFhCZHRpX3B4SVVUckI0RVpTbThESHktZnJMNUJSUjRWWWltUEM?oc=5"
-    },
-    {
-      "division": "SDV본부",
-      "d": "2026-12-26",
-      "t": "혼다, 소프트웨어 정의 자동차 부문 경쟁력 강화한다.",
-      "s": "다나와 자동차",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44emtKd2NEdkdLa2JQTk5hMUxENXQ1c3p4OXRjanVqcnctYTFqV1lGdUJTcnI4YkFQVl9CSVdmXzl2ZmVSaHgtcXl4aGR2RUVRbTV2TGhtTDQxanpld1E?oc=5"
     }
   ],
   "fx": {
-    "usdkrw": 1329.67,
-    "updatedAt": "2027-01-01T01:50:16.814Z"
+    "usdkrw": 1329.78,
+    "updatedAt": "2027-01-02T01:53:10.882Z"
   },
-  "updatedAt": "2027-01-01T01:50:16.814Z"
+  "updatedAt": "2027-01-02T01:53:10.882Z"
 }
